@@ -7,16 +7,14 @@ class Road{
         this.left=x-width/2;
         this.right=x+width/2;
 
-        const infinity=10000;
+        const infinity =1000000;
         this.top=-infinity;
         this.bottom=infinity;
-
     }
 
     draw(ctx){
         ctx.lineWidth=5;
         ctx.strokeStyle="white";
-
         for(let i=0;i<=this.laneCount;i++){
             const x=lerp(
                 this.left,
@@ -24,13 +22,15 @@ class Road{
                 i/this.laneCount
             );
         
-
-        ctx.beginPath();
-        ctx.moveTo(x,this.top);
-        ctx.lineTo(x,this.bottom);
-        ctx.stroke();
-
-    }
+         ctx.beginPath();
+         ctx.moveTo(x,this.top);
+         ctx.lineTo(x,this.bottom);
+         ctx.stroke();
+        }
+        
     }
 }
 
+function lerp(A,B,t){
+    return A+(B-A)*t;
+}
