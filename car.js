@@ -40,9 +40,9 @@ class Car {
             this.speed += this.friction;
         }
 
-        // if(Maths.abs(this.speed)<this.friction){
-        //     this.speed=0;
-        // }
+        if(Math.abs(this.speed)<this.friction){
+            this.speed=0;
+        }
 
         if (this.speed != 0) {
             const flip = this.speed > 0 ? 1 : -1;

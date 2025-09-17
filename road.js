@@ -25,12 +25,13 @@ class Road{
     getLaneCenter(laneIndex){
         const laneWidth=this.width/this.laneCount;
         return this.left+laneWidth/2+
-        Math,min (laneIndex,this.laneCount-1)*laneWidth;
+        Math.min (laneIndex,this.laneCount-1)*laneWidth;
     }
 
     draw(ctx){
         ctx.lineWidth=5;
         ctx.strokeStyle="white";
+
         for(let i=1;i<=this.laneCount-1;i++){
             const x=lerp(
                 this.left,

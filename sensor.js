@@ -25,6 +25,7 @@ class Sensor {
             };
             this.rays.push([start, end]);
         }
+        
 
         
     }
@@ -37,11 +38,12 @@ class Sensor {
                     this.rays[i][0].x,
                     this.rays[i][0].y
                 );
-                ctx.LintTo(
+                ctx.lineTo(
                     this.rays[i][1].x,
                     this.rays[i][1].y
                 );
                 ctx.stroke();
             }
         }
+    
 }
