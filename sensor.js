@@ -9,7 +9,11 @@ class Sensor {
     }
 
     update() {
-        this.rays = [];
+        this.#castRays();
+         }
+
+         #castRays(){
+            this.rays = [];
         for (let i = 0; i < this.rayCount; i++) {
             const rayAngle = lerp(
                 this.raySpread / 2,
@@ -28,7 +32,8 @@ class Sensor {
         
 
         
-    }
+   
+         }
     draw(ctx){
             for (let i = 0; i < this.rayCount; i++) {
                 ctx.beginPath();
